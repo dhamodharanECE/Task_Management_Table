@@ -12,7 +12,7 @@ app.use('/api/tasks', require('./routes/tasks'));
 
 const connectDB = async () => {
   try {
-    await mongoose.connect(process.env.MONGODB_URI || 'mongodb://localhost:27017/Task_Data');
+    await mongoose.connect(process.env.MONGODB_URI || 'mongodb+srv://dhamodharans:pass123@cluster0.sdep6.mongodb.net/tasks');
     console.log('MongoDB connected');
   } catch (error) {
     console.error('Database connection failed:', error);
