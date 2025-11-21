@@ -328,12 +328,10 @@ https://task-management-table-two.vercel.app/
 ```
 
 Images:
-```
+
 <img width="1920" height="1020" alt="image" src="https://github.com/user-attachments/assets/cbd63bd3-ff1d-44d0-a1f3-6a26acc7b664" />
 
 <img width="1920" height="1020" alt="image" src="https://github.com/user-attachments/assets/11dafb44-1b76-4fb9-b14b-04c0c0204c5d" />
-
-```
 
 # Backend Part:
 
@@ -343,10 +341,9 @@ https://task-management-table-iebe.vercel.app/api/tasks
 ```
 
 Images:
-```
+
 <img width="1920" height="1020" alt="image" src="https://github.com/user-attachments/assets/bf9fdd2b-2206-4139-a32a-d0cebe8458fc" />
 
-```
 
 ```
 [
