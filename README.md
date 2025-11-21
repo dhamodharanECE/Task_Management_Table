@@ -320,6 +320,66 @@ NODE_ENV=production
 ```
 REACT_APP_API_URL=http://localhost:5173/
 ````
+# Frontend Part:
+
+Development Link:
+```
+https://task-management-table-two.vercel.app/
+```
+
+Images:
+```
+<img width="1920" height="1020" alt="image" src="https://github.com/user-attachments/assets/cbd63bd3-ff1d-44d0-a1f3-6a26acc7b664" />
+
+<img width="1920" height="1020" alt="image" src="https://github.com/user-attachments/assets/11dafb44-1b76-4fb9-b14b-04c0c0204c5d" />
+
+```
+
+# Backend Part:
+
+Development Link:
+```
+https://task-management-table-iebe.vercel.app/api/tasks
+```
+
+Images:
+```
+<img width="1920" height="1020" alt="image" src="https://github.com/user-attachments/assets/bf9fdd2b-2206-4139-a32a-d0cebe8458fc" />
+
+```
+
+```
+[
+  {
+    "_id": "691f1a36aec6aaa717d10788",
+    "title": "Q-Kart Frontend",
+    "description": "QKart is an e-commerce application offering a variety of products for customers to choose from.",
+    "status": "completed",
+    "createdAt": "2025-11-20T13:40:06.003Z",
+    "updatedAt": "2025-11-21T00:42:53.019Z",
+    "__v": 0
+  },
+  {
+    "_id": "691f1a1aaec6aaa717d10785",
+    "title": "QTrip_Dynamic",
+    "description": "QTrip is a travel website aimed at travellers looking for a multitude of adventures in different cities.",
+    "status": "in-progress",
+    "createdAt": "2025-11-20T13:39:38.316Z",
+    "updatedAt": "2025-11-21T00:43:28.298Z",
+    "__v": 0
+  },
+  {
+    "_id": "691f1624f812fb3c679f8178",
+    "title": "QTripStatic",
+    "description": "QTrip is a travel website aimed at travellers looking for a multitude of adventures in different cities.",
+    "status": "pending",
+    "createdAt": "2025-11-20T13:22:44.159Z",
+    "updatedAt": "2025-11-20T13:39:05.728Z",
+    "__v": 0
+  }
+]
+```
+
 
 # 📝 Development Guidelines
 
@@ -346,6 +406,7 @@ Handle errors gracefully
 Use environment variables for configuration
 
 # 🤝 Contributing
+
 Fork the project
 
 Create your feature branch (git checkout -b feature/AmazingFeature)
